@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>My spotifer (tailwind)</title>
+</head>
+
+<body>
+    <div class="bg-pink-200 p-4 min-h-screen w-full">
+        <!-- ตรงนี้หัว -->
+        <div class="bg-slate-100 flex flex-col items-center">
+            <h1>My spotifer</h1>
+            <img class="w-[100px] rounded-full" src="https://picsum.photos/seed/picsum/200">
+            <botton class="mt-4 bg-slate-400 m-2 rounded-full p-2">edit profile</botton>
+
+        </div>
+
+        <!-- สวนข้อมูลตัวเลข -->
+        <div class="flex justify-around">
+
+            <div class="flex flex-col items-center">
+                <p class="text-xl">23</p>
+                <p class="text-sm">PLAYLISTS</p>
+            </div>
+            <div class="text-center">
+                <p class="text-xl">500</p>
+                <p class="text-sm">FOLLOWER</p>
+            </div>
+            <div class="flex flex-col items-center">
+                <p class="text-xl">700</p>
+                <p class="text-sm">FOLLOWING</p>
+
+            </div>
+        </div>
+
+
+        <hr>
+
+
+
+        <div>
+            <!-- ส่วนของเพลย์ลิสท -->
+            <h1 class="font-bold text-xl">Playlists</h1>
+            <img class="w-[50px] rounded" src="https://picsum.photos/seed/picsum/200">
+            <div>
+                <p>Album name</p>
+                <p>100 likes</p>
+
+            </div>
+            <p>See all playlists</p>
+        </div>
+
+        <!-- ส่วนfooter -->
+        <hr>
+
+
+    </div>
+    <div class=" flex justify-around fixed bottom-6 w-full bg-red-500">
+
+        <div class=" flex flex-col items-center">
+
+            <i class="fa-solid fa-house"></i>
+            <p>Home</p>
+        </div>
+
+
+        <div class="flex flex-col items-center">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <p>Search</p>
+
+        </div>
+        <div class=" flex flex-col items-center">
+            <i class="fa-solid fa-book"></i>
+            <p>Library</p>
+
+        </div>
+    </div>
+</body>
+
+</html>
